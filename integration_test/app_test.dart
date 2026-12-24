@@ -34,3 +34,4 @@ void main() {
     expect(find.text('Ingresos y egresos por mes'), findsOneWidget);
   });
 }
+
