@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Claves de cliente de Firebase revisadas y archivos generados"
+paths = [
+  '''(^|[\\/])\.dart_tool[\\/]''',
+  '''(^|[\\/])build[\\/]''',
+  '''android[\\/]app[\\/]google-services\.json$''',
+  '''lib[\\/]firebase_options\.dart$''',
+]

@@ -121,3 +121,5 @@ credentials/
 
 # Dependencias de Node.js
 node_modules/
+
+lib/firebase_options.dart
